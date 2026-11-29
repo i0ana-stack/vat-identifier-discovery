@@ -1,0 +1,4 @@
+age_band,frame_share,sample_share_unweighted,sample_share_weighted
+b_2-10y,0.4049,0.375,0.4307
+c_10y+,0.3013,0.365,0.2854
+a_<2y,0.2938,0.26,0.2839

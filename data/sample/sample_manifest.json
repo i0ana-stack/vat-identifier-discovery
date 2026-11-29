@@ -1,0 +1,21 @@
+{
+  "snapshot_date": "2026-11-01",
+  "seed": "veridion-vat-2026",
+  "n_per_stratum": 100,
+  "n_total": 400,
+  "frame_size": 4212539,
+  "uncovered_OTHER": 779,
+  "covered_frame": 4211760,
+  "frame_rule": "company_status = 'Active' AND company_category IN ('Private Limited Company', 'Public Limited Company', 'Limited Liability Partnership') AND accounts_category <> 'DORMANT' AND sic_1 NOT LIKE '99999%' AND sic_1 NOT LIKE '98000%' AND postcode IS NOT NULL AND trim(postcode) <> ''",
+  "sample_fingerprint_sha256": "b9306ff540e47e41eb24cb196429c2c23d9f8237e219739e9fa47637fd065906",
+  "input_zip_sha256": {
+    "BasicCompanyData-2026-11-01-part1_7": "04ab22d67a81ffda6c3f5e1ff85e904004ef32999fab9f5285568a02ca874b44",
+    "BasicCompanyData-2026-11-01-part2_7": "ca18eb846a1644c23ec14cea9e45e725583474049f1d47dccdb859dc855b0924",
+    "BasicCompanyData-2026-11-01-part3_7": "cf81dfcd9df1dec59a2afc2619e06c59eb03dd0e3e45db4c80cf3dab4fc50518",
+    "BasicCompanyData-2026-11-01-part4_7": "7cb7f6d5186fb2cf3e79d8d3a9307bd3f981d579182c64b45b21d074e95b329b",
+    "BasicCompanyData-2026-11-01-part5_7": "61d1b6b0c7ec2b63d3b0ae7a3ef6bcbf1ab1899e8def2125a50fa96a7841dda9",
+    "BasicCompanyData-2026-11-01-part6_7": "c544b039d5494a595fefd53bda2f90b5f41bd5feb9b9e740f93ff0b85f25c886",
+    "BasicCompanyData-2026-11-01-part7_7": "3f6f166129005ff64cf7af932521571f497ef64eb81a3f4716c78fb36916b0f0"
+  },
+  "created_utc": "2026-11-20T00:51:38Z"
+}

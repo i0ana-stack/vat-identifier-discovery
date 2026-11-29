@@ -1,0 +1,9 @@
+# All free / open-source. Project spend: £0.
+duckdb>=1.1
+pandas>=2.0
+pyarrow>=14
+python-stdnum>=1.20   # used only in tests, to cross-check the VAT checksum
+pytest>=8
+requests>=2.31
+beautifulsoup4>=4.12
+protego>=0.3     # RFC 9309 robots.txt matching (free, open source)

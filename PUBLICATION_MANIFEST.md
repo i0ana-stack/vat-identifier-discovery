@@ -1,0 +1,123 @@
+# Publication manifest
+
+**Package built 26 November 2026; manifest regenerated from the current files on 29 November 2026. Authorship-language revision prepared after the initial GitHub upload; revised files not yet uploaded.**
+
+- This package was built from an explicit list of files copied from the private project repository. File paths are preserved. Private originals were not modified.
+- **Author approved scoped publication on 29 November 2026; full D-010 review remains open (exhaustive contextual review, private-storage access and source terms unverified).** See scoped approval record (`docs/privacy_review_checklist.md`).
+- **`SUBMISSION.md` in this package is version 1.3 (29 November 2026); delivery remains pending.**
+- Withheld values are shown as `[USt-IdNr. withheld]` (German VAT identifiers) and `[request ID withheld]` (VIES consultation request IDs).
+- **Germany EXP-024:** what was recovered is candidate-extraction logic from the working notebook, **not** the complete original EXP-024 pipeline. The exact historical notebook revision used for EXP-024 is unverified.
+- The reviewer's personal name is replaced only in the reviewer/sign-off record `docs/privacy_review_checklist.md`. Individual authorship and AI-assistance attribution are clarified in the 29 November revision below.
+- This manifest does not list its own hash or size.
+
+## 1. Files in the package (45 files, plus this manifest)
+
+| Path | Status | Original (private repository) | Original SHA256 | Publication SHA256 | Publication size (bytes) |
+|---|---|---|---|---|---|
+| `.gitignore` | SANITISED / CORRECTED | `.gitignore` | `1286c377dc09b3377081279cd6c406ef11376178353622c0a320b436c7d77af6` | `fb7e1d268434689ed79fd5399add5e1a43b2be4b65c86a2a282ab64bf0c96f4b` | 572 |
+| `README.md` | REVISED PUBLICATION COPY | `README_proposed_v3.md` | `dfebf2f8cc88bd39b57509bc26f3bcf62f87ee10f9d1f06db2b5dda9ad225c59` | `92eb0f2de758844252a013135e6d4efa3f5cdf1e5a8546495f338a0717af0cda` | 21606 |
+| `SUBMISSION.md` | REVISED PUBLICATION COPY | `SUBMISSION.md` | `41f0eb955b2d21e726e68a41226a2546cd817c91e2f0081b5e021486bbbb90b5` | `fa9cd0dbadbcc9ad80b7def046d1c8a67a15d00b6dcf1bed9736f60f38de95a8` | 28774 |
+| `data/sample/frame_counts.csv` | UNCHANGED COPY | `data/sample/frame_counts.csv` | `7baf27c63ebe11ec3d4ebdd340888aaf1568b1483b790bf926f9f7c2406319b4` | `7baf27c63ebe11ec3d4ebdd340888aaf1568b1483b790bf926f9f7c2406319b4` | 155 |
+| `data/sample/representativeness_age_band.csv` | UNCHANGED COPY | `data/sample/representativeness_age_band.csv` | `fe9677da32056948fdab0895aad72ff4380d54ae32c884a31fff3586cac119f6` | `fe9677da32056948fdab0895aad72ff4380d54ae32c884a31fff3586cac119f6` | 147 |
+| `data/sample/representativeness_jurisdiction.csv` | UNCHANGED COPY | `data/sample/representativeness_jurisdiction.csv` | `a62277fe24a1d2446681701355ac1cb00c7e4e7f03c3648b2a53fcf121da0926` | `a62277fe24a1d2446681701355ac1cb00c7e4e7f03c3648b2a53fcf121da0926` | 174 |
+| `data/sample/representativeness_sic_section.csv` | UNCHANGED COPY | `data/sample/representativeness_sic_section.csv` | `83c05b855108fe8f610762326b309c2217d093703c26d3f6729d14ec48719765` | `83c05b855108fe8f610762326b309c2217d093703c26d3f6729d14ec48719765` | 550 |
+| `data/sample/sample_manifest.json` | UNCHANGED COPY | `data/sample/sample_manifest.json` | `fcc1947f97e0f04235207839338afd0ea5fd12f951b53c4e75bf04ea539f6bf1` | `fcc1947f97e0f04235207839338afd0ea5fd12f951b53c4e75bf04ea539f6bf1` | 1429 |
+| `docs/01_requirements_traceability.md` | REVISED PUBLICATION COPY | `docs/01_requirements_traceability.md` | `75244e479f49d2137e27b6eb1635998e534cc3775ba727bc0aa4e9a0d2eb1e4b` | `ef306a58d840d49f5514c24164cf07655cbf8e70708e1e1cbf28524dfb6c9e18` | 17387 |
+| `docs/02_decision_log.md` | REVISED PUBLICATION COPY | `docs/02_decision_log.md` | `b84827c237ca18a793bd3cf8134e302dc6e28cb35180d360b2d3582b108f7659` | `32a2d827b993a7c87d3f9b95fc359cffb79ee400463e0a3b58318aa40c414e1c` | 19597 |
+| `docs/03_source_inventory.md` | SANITISED / CORRECTED | `docs/03_source_inventory.md` | `1b745580b9b4a215669937d912078426faffb9db6393d697e6a2d0a9657d6aae` | `37e8423f433560a14612d9af6c736e8f747c19f2f9579857dd604505baf72be7` | 21478 |
+| `docs/04_experiment_log.md` | REVISED PUBLICATION COPY | `docs/04_experiment_log.md` | `5d58c105c3839bdfa17cbcf7b05a58f1858a596e7a39398a1faf328a5d1e5d93` | `659953e906fc9ad29b220f644d72406249cee6e1bd31810b3fc02146853e52d1` | 91512 |
+| `docs/05_sampling_design.md` | REVISED PUBLICATION COPY | `docs/05_sampling_design.md` | `ac5d40f60a08118ddec89f4f662dd5198f608a62d31c1057b5e78669ab9030d5` | `d801cdd80a1fd5bfa311626d7f32068b895c8f786405c1a0256b23e2db54bec4` | 7831 |
+| `docs/06_economics.md` | UNCHANGED COPY | `docs/06_economics.md` | `184f155a160126edbe33ae3ab683731fc0ecf83a1272ade3bcf888e7286e81e6` | `184f155a160126edbe33ae3ab683731fc0ecf83a1272ade3bcf888e7286e81e6` | 11192 |
+| `docs/07_scaling.md` | UNCHANGED COPY | `docs/07_scaling.md` | `3c6fec2b10fa128e8a85bb7b94d93d7b6812f94300f4d12d543ea0fab6f2daad` | `3c6fec2b10fa128e8a85bb7b94d93d7b6812f94300f4d12d543ea0fab6f2daad` | 6589 |
+| `docs/08_legal_governance_risk.md` | REVISED PUBLICATION COPY | `docs/08_legal_governance_risk.md` | `15803e27cc903272623b6663c838e09c9303d3bee71f9dbf85d0dbd38fc63a91` | `ed85c0f906058137dd26fd26984c89d189ca4ff64b85758d75a050a8d43fcd26` | 21164 |
+| `docs/09_international_DE_NO.md` | SANITISED / CORRECTED | `docs/09_international_DE_NO.md` | `5a6da2c294064b6ecb5504f89145e81e63d7aefbd9a4ac41d54d471b32bebac8` | `a0499f624c834d29b9b719618bfba9c26db09f21306e2c13891b8cf0540d60d8` | 43315 |
+| `docs/11_results_analysis.md` | REVISED PUBLICATION COPY | `docs/11_results_analysis.md` | `832edc283e0f96604fd4f5cc6ea80d282f1708418dd959f798fdf5f199c169c7` | `67d0a61366d56f8c1f8473a0a3466a5ec646a3ff33d25dd27faad39adfcc517e` | 11418 |
+| `docs/e13_manual_audit_protocol.md` | UNCHANGED COPY | `docs/e13_manual_audit_protocol.md` | `f7b077de4c1793bfff373efc50587561c08854fa11ec1225fd2c646a9684fa25` | `f7b077de4c1793bfff373efc50587561c08854fa11ec1225fd2c646a9684fa25` | 3885 |
+| `docs/germany_exp024_reproduction.md` | SANITISED / CORRECTED | `docs/germany_exp024_reproduction.md` | `f3b2879c783f28b0943adece9c7879e10e15d2930ae7da326fc967097900d424` | `d3869a1a6353c1b8766c3819299395d63317b4452a177689cf66de2ac698ad87` | 9732 |
+| `docs/privacy_review_checklist.md` | REVISED PUBLICATION COPY | `docs/privacy_review_checklist.md` | `864b929031b3a3ef838a27809d93828e7c5d1bf49ab7193f97438a0b25b3c57e` | `b4c3d41d31bcfdee4d6692b9634826ebcbd638c371bebeac14252174d7989837` | 29797 |
+| `notebooks/01_companies_house_ingest_and_sample.ipynb` | REVISED PUBLICATION COPY | `notebooks/01_companies_house_ingest_and_sample.ipynb` | `ba1a61f11c9dbe276e48fde0e647b19d949dde1b34040bec35141ca0a201d8c4` | `cc0ccb9c481f6b6c25f9a9301f96f9a37b3b004afd75acc512486e284836a9fb` | 20641 |
+| `notebooks/02_discovery_pipeline.ipynb` | REVISED PUBLICATION COPY | `notebooks/02_discovery_pipeline.ipynb` | `331556f254531bdc1d6dcc8762170be333537f0c96b6ec53ea75024697ed0842` | `239c8b0b81f485bae9c30ba86ca1691b1d87b7c6ab8c02d3da98e44bb202e1cd` | 31489 |
+| `requirements.txt` | REVISED PUBLICATION COPY | `requirements.txt` | `f2cfb9e3c18ecc4a13d331f21b986f27982d8555b8ad5b57cbae11b3d2025e0f` | `1fae29be5a16e2aff67f899cec0bb7275023f0a2088620b6a1ec89250e4016bb` | 272 |
+| `scripts/build_hmrc_register.py` | UNCHANGED COPY | `scripts/build_hmrc_register.py` | `395704e3d2cfedc97c321b6a3240fa5fb2b6d00d835bfbac3b34ebb1c7c59905` | `395704e3d2cfedc97c321b6a3240fa5fb2b6d00d835bfbac3b34ebb1c7c59905` | 11822 |
+| `scripts/reconstruct_exp022.py` | UNCHANGED COPY | `scripts/reconstruct_exp022.py` | `c1e448b5a4d9d46548a1218353560c4f5c14ce0071c0a51b87e6638bdc17966e` | `c1e448b5a4d9d46548a1218353560c4f5c14ce0071c0a51b87e6638bdc17966e` | 18162 |
+| `src/vatdisc/__init__.py` | UNCHANGED COPY | `src/vatdisc/__init__.py` | `16fae23912c8277b6388e25224c0d34d7a38eb0e5ee5a3a2bb1ac27a00c712b6` | `16fae23912c8277b6388e25224c0d34d7a38eb0e5ee5a3a2bb1ac27a00c712b6` | 173 |
+| `src/vatdisc/checksum.py` | REVISED PUBLICATION COPY | `src/vatdisc/checksum.py` | `80def2c69242f3fe187c1f22cb11bf40195d760a0006fa488b66301b36af203a` | `d8d661d9eb7831c34e5088bf8e436f2ecf5bacf15a1f3890b0ea95f26c5170a2` | 2079 |
+| `src/vatdisc/config.py` | UNCHANGED COPY | `src/vatdisc/config.py` | `11795d3d5648d04a30d93eeb45bd25f97d49567f24848b220bfac48b4d52654e` | `11795d3d5648d04a30d93eeb45bd25f97d49567f24848b220bfac48b4d52654e` | 1227 |
+| `src/vatdisc/discover_web.py` | REVISED PUBLICATION COPY | `src/vatdisc/discover_web.py` | `d1d40443bc68ab969cd5539af9c4e5a0d67aaeefa38e8c6ee28ea28ef0e29a84` | `56aa13689b75a1a346b34f044034d81cc7f27b528c2c72e3bae1d7d4f05dc10a` | 34978 |
+| `src/vatdisc/estimate.py` | REVISED PUBLICATION COPY | `src/vatdisc/estimate.py` | `b9bd9ea69ca10054c9a6730a26f51e0fabfcde8d5f0c1b1768e218b42fd22d03` | `d889c2264abc52d114558900f9a5cee94b6d7a013b6124f8198546c9581e90f7` | 3600 |
+| `src/vatdisc/germany_reproduction.py` | UNCHANGED COPY | `src/vatdisc/germany_reproduction.py` | `0e9d6e5d07dd77b47a4ddc813bd96aa47430a2c36e9e934f9a98d5da2866d3d3` | `0e9d6e5d07dd77b47a4ddc813bd96aa47430a2c36e9e934f9a98d5da2866d3d3` | 7862 |
+| `src/vatdisc/ingest.py` | REVISED PUBLICATION COPY | `src/vatdisc/ingest.py` | `a5029088deca44845aa3f64325a27b381bd0e50ff3b4302fe576aa3febf52064` | `fb60bb9e1be819a007680a8453f3f46f1c1d147888a0f1883f788df4be95cbe9` | 4700 |
+| `src/vatdisc/normalise.py` | REVISED PUBLICATION COPY | `src/vatdisc/normalise.py` | `87a87cc43c57f7bcb4cd491bc9d21e9f92c11a1d14f2856b6010dc5e66d2da15` | `2e69596e9173dc00a27744ec5b99a5b866860bab90b4127d91330d2a0aa4fe00` | 3435 |
+| `src/vatdisc/sample.py` | UNCHANGED COPY | `src/vatdisc/sample.py` | `36f68e393a3c30190fe491089dff6e62e48c54f3c86e21c7fc3e1e25369b7abb` | `36f68e393a3c30190fe491089dff6e62e48c54f3c86e21c7fc3e1e25369b7abb` | 5994 |
+| `tests/conftest.py` | UNCHANGED COPY | `tests/conftest.py` | `56da5849768422f369efea5806626276c4065e280951cc87ab3fe8d217fa3ca0` | `56da5849768422f369efea5806626276c4065e280951cc87ab3fe8d217fa3ca0` | 97 |
+| `tests/test_checksum.py` | REVISED PUBLICATION COPY | `tests/test_checksum.py` | `933078680334089a542cd866660e73971bbf0f5ae9eee36284c3e14a62e48003` | `21fdedf17802110065456dc91358567f9e5557fb5278d25502c14b3f399d7a8b` | 1796 |
+| `tests/test_company_numbers.py` | UNCHANGED COPY | `tests/test_company_numbers.py` | `fd94454db55c7b380a96fa98a30f7f4766134cdcea142ce221c6dad435ef369f` | `fd94454db55c7b380a96fa98a30f7f4766134cdcea142ce221c6dad435ef369f` | 6538 |
+| `tests/test_discover_web.py` | REVISED PUBLICATION COPY | `tests/test_discover_web.py` | `c1dd8185c67c40da17c22110ea00afd2b57bfe2fdb8868595e8e748fd05244fb` | `71f03e4ebd13f95cee8dc3d67b40a490c1718c3f3ee540fc2ed18e7633ccf781` | 8766 |
+| `tests/test_estimate.py` | UNCHANGED COPY | `tests/test_estimate.py` | `aa2c4206d61daea569ea71c864aa956122bca5c13a2b71c43edee3f4a9c3c163` | `aa2c4206d61daea569ea71c864aa956122bca5c13a2b71c43edee3f4a9c3c163` | 1637 |
+| `tests/test_missing_values.py` | UNCHANGED COPY | `tests/test_missing_values.py` | `b1bad2d98e2b274c51fbc6e93c70933aae5f5fc471a5fa1b76dbe440151c5934` | `b1bad2d98e2b274c51fbc6e93c70933aae5f5fc471a5fa1b76dbe440151c5934` | 5851 |
+| `tests/test_normalise.py` | UNCHANGED COPY | `tests/test_normalise.py` | `e7ce92b190c166798aebc8a53b06bd83fa12673556af032b20c5079844ca4b05` | `e7ce92b190c166798aebc8a53b06bd83fa12673556af032b20c5079844ca4b05` | 1135 |
+| `tests/test_output_tables.py` | UNCHANGED COPY | `tests/test_output_tables.py` | `9eb4fefdde7edb17020d2be8cb8d723ae24b81bfe321f9a9b2191338463e107b` | `9eb4fefdde7edb17020d2be8cb8d723ae24b81bfe321f9a9b2191338463e107b` | 2802 |
+| `tests/test_robots.py` | UNCHANGED COPY | `tests/test_robots.py` | `6e358ea28c4238ec5853c77685e781ad3a24ee5218e3e31db1b3165e6e8b8716` | `6e358ea28c4238ec5853c77685e781ad3a24ee5218e3e31db1b3165e6e8b8716` | 8794 |
+| `tests/test_sample.py` | UNCHANGED COPY | `tests/test_sample.py` | `a0d840b54d05cd8d1f229ac54529daf96f779b6361060be4f6b1cc56e037ab90` | `a0d840b54d05cd8d1f229ac54529daf96f779b6361060be4f6b1cc56e037ab90` | 1393 |
+
+## 2. Changes made for publication
+
+The following bullets document the historical 26 November build. Superseding 27 November changes are recorded in §2a.
+
+- **`.gitignore`**: 15 lines appended (lines 13-27) listing private paths that must never be published.
+- **`README.md`**: Built from the working draft `README_proposed_v3.md`. Repository-map rows for excluded files removed (`docs/00`, `docs/12`, `docs/CHANGELOG.md`, `data/manual_audit/`, `tests_germany/`). Notebook 01 row notes the cleared output; `data/sample/` row describes the manifest and aggregate tables only; provenance note no longer cites the changelog. New section *What this package does not contain*. *Reproduce* rewritten: the sample file is not included, and exact regeneration depends on the privately retained 2026-11-01 snapshot. Licence-table statement corrected (no sanitised sample copy exists). Germany EXP-024 row (line 62): states that candidate-extraction logic from the original EXP-024 work has been recovered in the working Colab notebook (not the complete original pipeline), that the exact historical notebook revision is unverified, and that the reproduction is separately implemented with the same regex and classification rules (implementation-independent, not methodologically independent). Notebook reference (line 71): the Drive working notebook `02_discovery_pipeline_013_rev5.ipynb` holds the Germany cells; the '(2)' copy is described as unverified and not inspected.
+- **`SUBMISSION.md`**: **PROPOSED version 1.1, NOT YET APPROVED by the author.** The approved version 1 is unchanged in the private repository. Changes: version line; §3 note (line 84) that the sample file is not included and cannot be regenerated from the package alone (regeneration needs the privately retained 2026-11-01 snapshot); §7 Germany Reproducibility row (line 196): candidate-extraction logic from the original Germany EXP-024 work recovered from the working Colab notebook; exact notebook revision present when EXP-024 ran not verified; reproduction separately implemented with the same regex and classification rules (implementation-independent, not methodologically independent). §11 Germany limitation row (line 283): German candidate-extraction logic recovered; exact historical notebook revision unverified; not the complete original EXP-024 pipeline; reproduction by a separate implementation of the same extraction rules, not an independent check of the method. §10 'Not yet excluded' bullet replaced by the publication-package statement; §11 R10 bullet removed (R10 is addressed in the README); §13 rows for `docs/12` and the original brief removed, tests and sample rows corrected, manifest row added.
+- **`docs/01_requirements_traceability.md`**: R10 (line 37): marked complete, with evidence pointing to the README *Debate topics* section and lines, checked against the four topics in the brief; old evidence struck through. R11 (line 38): Germany reproducibility wording and status corrected (dated, old text struck through): candidate-extraction logic recovered in the working Colab notebook, not recovery of the complete original EXP-024 pipeline; exact historical notebook revision unverified; reproduction reuses the same regex and classification rules (implementation-independent, not methodologically independent). R12 (line 39): obsolete 'SUBMISSION.md does not [exist]' struck through; status Partial (version 1.1 unapproved, D-010 open, not delivered). Completed R10 item removed from the next-actions list (numbering not changed).
+- **`docs/03_source_inventory.md`**: Line 48: the sample file is kept privately and not included. Line 116: Germany EXP-024 provenance corrected (dated, old text struck through): candidate-extraction logic from the original EXP-024 work recovered in the working Colab notebook (not the complete original pipeline); exact historical notebook revision present when EXP-024 ran not verified; reproduction separately implemented with the same regex and classification rules (implementation-independent, not methodologically independent).
+- **`docs/04_experiment_log.md`**: Withheld: 12 German VAT identifier occurrences (lines 652, 653, 694, 695, 716, 717, 756, 764, 771) and 2 VIES request IDs (lines 694, 695). Germany EXP-024 provenance corrected (dated revisions; old text struck through; frozen 2026-11-26). The frozen wording says 'plausible original extraction code' and is qualified by the scope-of-recovery paragraph (line 684): candidate-extraction logic recovered (plausible, from the working notebook; cells 86, 89, 105 and 107), **not** the complete original EXP-024 pipeline; exact historical notebook revision unverified; reproduction separately implemented with the same regex and classification rules (implementation-independent, not methodologically independent). Also: cell-timestamp paragraph (line 685); notebook filename corrected to `02_discovery_pipeline_013_rev5.ipynb`; note explaining why the hashed module and its manifest keep their 24 November wording.
+- **`docs/08_legal_governance_risk.md`**: Dated publication notes: sample file not published; repository statement struck through and replaced; R10 risk mitigation cell updated. Risk ratings unchanged.
+- **`docs/09_international_DE_NO.md`**: Withheld: 6 German VAT identifier occurrences (lines 86, 87, 111, 124, 125) and 2 VIES request IDs (lines 124, 125). Germany EXP-024 provenance corrected (dated revisions; old text struck through; frozen 2026-11-26). The frozen wording says 'plausible original extraction code' and is qualified by the scope-of-recovery paragraph (line 106): candidate-extraction logic recovered (plausible, from the working notebook; cells 86, 89, 105 and 107), **not** the complete original EXP-024 pipeline; exact historical notebook revision unverified; reproduction separately implemented with the same regex and classification rules (implementation-independent, not methodologically independent). Also: cell-timestamp paragraph (line 108).
+- **`docs/germany_exp024_reproduction.md`**: Withheld: 2 German VAT identifier occurrences. Note that `tests_germany/` is not included and cannot be re-run from the package. Germany EXP-024 provenance corrected (frozen 2026-11-26), with the scope-of-recovery paragraph (line 7): candidate-extraction logic recovered (plausible, from the working notebook; cells 86, 89, 105 and 107), **not** the complete original EXP-024 pipeline; exact historical notebook revision unverified; reproduction separately implemented with the same regex and classification rules (implementation-independent, not methodologically independent). Source notebook filename corrected to `02_discovery_pipeline_013_rev5.ipynb`, distinguishing the recovered notebook from the unverified historical revision; cell-timestamp paragraph; note explaining why the hashed module and its manifest keep their 24 November wording.
+- **`docs/privacy_review_checklist.md`**: Publication header added: D-010 OPEN, nothing ticked, unsigned. Status line updated (old line struck through). In this reviewer/sign-off record only, the reviewer's personal name (16 occurrences) is replaced with 'the project author'. Line 222: the '(2)' working-copy reference struck through and replaced with a dated note (Drive notebook verified; '(2)' copy unverified, not inspected). No checklist item, finding or decision changed.
+- **`notebooks/01_companies_house_ingest_and_sample.ipynb`**: Cell 15 (sample drawing): saved output 2 of 2 removed, an 8-row preview showing company names and full postcodes. All cell sources, the other 33 outputs and the metadata are unchanged.
+
+## 2a. Updates on 27 November 2026
+
+- README: corrected notebook provenance, safe offline quick start and targeted QA evidence.
+- SUBMISSION: version 1.2, updated AI disclosure, scoped conclusion, QA evidence and illustrative cost scenario; privacy status updated.
+- Both notebooks: corrected publication derivatives, all saved outputs cleared; not byte-identical to historical notebooks.
+- Privacy checklist: author-approved exclusion, name and retention decisions recorded; scoped author approval recorded 29 November; full D-010 remains open.
+- No source modules or tests changed in this final packaging step. No historical experiments rerun.
+
+## 3. Excluded and kept privately
+
+| Private file | SHA256 | Reason |
+|---|---|---|
+| `data/sample/uk_sample_v1.csv` | `0e7e9f65cd585ad8b99b82d5f49125ab24e9fbd18c26da3cd08b3a28cb61a2df` | Registered-office addresses (possible home addresses). Kept privately. |
+| `data/manual_audit/e13_exploratory_review_2026-11-23.csv` | `01266fa32a390e6e2066da33e32cb65fd341b7c3198a3aa00028411c6dd620b2` | Publication privacy review of its observations not complete. |
+| `data/manual_audit/README.md` | `69c41b609373456a85c98f80d70dcc13fca7649f441b7927aaf8e41ab0bf351f` | Describes the excluded audit record. |
+| `data/results/README.md` | `e4adbe76a22016463f4e78a8bf1189121feeec9e6c5584b2d5c38ef670e6d929` | Internal working note on run outputs. |
+| `data/results/e13_manual_audit_sheet.csv` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` | Unused sheet (0 bytes in this copy). |
+| `docs/00_audit_and_execution_plan.md` | `f3d660c0e178bb8199ed4bdb6566131a0f95bbbca46d4120a0ae3d5dafb7af5f` | Internal planning and recruiter strategy. |
+| `docs/10_interview_prep.md` | `a5ddba76d69e6573ca4341fcd35497978f3ff9f18372016b459b2a08bbd2bd4f` | Internal interview preparation. |
+| `docs/12_final_gap_closure_plan.md` | `8ec6f0ff501ab3890cb098c838966d2c83e2dc6d322520b6449fea0fe7054a31` | Internal planning. |
+| `docs/CHANGELOG.md` | `61b543e630adab6de39c423a0608f99c1e9b5bbd41968356bac64121cd8b8de3` | Internal working edit log. |
+| `docs/assignment_original.md` | `f53e2ed653038efc363cea97d9e90df8dfa1a1fa66c9ae8243e79aa8dc1f36c8` | Employer's brief; not republished. |
+| `tests_germany/test_germany_reproduction.py` | `951b8705f5c90b9877d478fad0eded28f05b52853f391dbcb4ff96c4e495462b` | Contains the German identifiers; needs private HTML. |
+| `README.md` | `397e563f2810ce7296cf24a97144a751a2ba00487c9b3ded313f50a6e288454a` | Superseded working README; the package README is built from README_proposed_v3.md. |
+| `README_proposed.md` | `7b14c1c2092dbed274671acbb3cdebc0a06ae63027fa3e8f46906556eb509ae9` | Working draft. |
+| `README_proposed_v2.md` | `893ec70af5758de93e40068b8075b1c397147a2a5c08ad65b7cbd751325963cc` | Working draft. |
+| `README_proposed_v3.md` | `dfebf2f8cc88bd39b57509bc26f3bcf62f87ee10f9d1f06db2b5dda9ad225c59` | Working draft; source of the package README. |
+
+Also kept privately (not hashed here):
+
+- data/interim/: Full-population Parquet and its report (already excluded by `.gitignore`).
+- data/raw/: German HTML pages and Norwegian API responses (Drive only).
+- data/derived/: EXP-022 reconstruction, Germany EXP-024 evidence and reproduction outputs, Norway EXP-025 entities (Drive only).
+- data/verification/: HMRC register and builder outputs, VIES record (Drive only).
+- data/results/ run folders: Pilot and full run folders, checkpoints, manifests; Norway results (Drive only).
+- Colab working copies `02_discovery_pipeline_013_rev5*.ipynb`: Working notebooks with saved outputs (Drive only).
+- `README_PREVIOUS_VERSION.md`, `MyDrive/vat_archive/`: Superseded working files (Drive only).
+
+## 29 November delivery update
+
+README, SUBMISSION and privacy checklist updated to record scoped author approval. All other payload files unchanged. Current hashes above supersede prior publication hashes; private provenance retained. No new test execution or legal clearance claimed.
+
+## 29 November authorship-language revision
+
+Individual author voice and neutral technical descriptions replace misleading collective wording. The historical AI-assistant role (TL) and AI-use disclosure remain explicit. Historical quotations, synthetic fixtures and source URLs retain their original wording. Python executable ASTs (excluding docstrings) and notebook code ASTs were checked unchanged. No historical experiment rerun or new legal clearance is claimed. Revised files: `README.md`, `SUBMISSION.md`, `docs/01_requirements_traceability.md`, `docs/02_decision_log.md`, `docs/04_experiment_log.md`, `docs/05_sampling_design.md`, `docs/08_legal_governance_risk.md`, `docs/11_results_analysis.md`, `docs/privacy_review_checklist.md`, `notebooks/01_companies_house_ingest_and_sample.ipynb`, `notebooks/02_discovery_pipeline.ipynb`, `requirements.txt`, `src/vatdisc/checksum.py`, `src/vatdisc/discover_web.py`, `src/vatdisc/estimate.py`, `src/vatdisc/ingest.py`, `src/vatdisc/normalise.py`, `tests/test_checksum.py`, `tests/test_discover_web.py`.
