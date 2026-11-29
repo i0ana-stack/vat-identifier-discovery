@@ -1,0 +1,27 @@
+# raw and large data never go to Git
+data/raw/
+data/interim/
+*.parquet
+*.zip
+# secrets
+.env
+*.key
+# python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+# --- private: never publish (D-010 packaging, 2026-11-26; see PUBLICATION_MANIFEST.md) ---
+data/sample/uk_sample_v1.csv
+data/manual_audit/
+data/derived/
+data/verification/
+data/results/
+tests_germany/
+*_rev5*.ipynb
+docs/00_audit_and_execution_plan.md
+docs/10_interview_prep.md
+docs/12_final_gap_closure_plan.md
+docs/CHANGELOG.md
+docs/assignment_original.md
+README_proposed*.md
+README_PREVIOUS_VERSION.md
